@@ -13,7 +13,7 @@ Hi! My name is **Max** (sometimes known as **RedcXca**), and I am a fourth-year 
 
 ## Experience
 
-I've previously worked at **Ivo**, **Geotab**, **TUQ**, and **TikTok**! With my art background I'm naturally drawn to frontend design, but I'm usually doing fullstack roles to maximize shareholder value
+I've previously worked at **Ivo**, **Geotab**, **TUQ**, and **TikTok**! With my art background I'm naturally drawn to frontend design, but I'm usually doing fullstack roles to maximize shareholder value.
 
 ## Some illustrations I've done
 
